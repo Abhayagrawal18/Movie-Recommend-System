@@ -6,14 +6,11 @@ import time
 import requests
 import os
 
+import gdown
 
 def download_similarity():
     url = "https://drive.google.com/uc?id=1oM8nmC4B60wSF7xO63LpZMKKWS9xnrqS"
-
-    response = requests.get(url)
-
-    with open("similarity.pkl", "wb") as f:
-        f.write(response.content)
+    gdown.download(url, "similarity.pkl", quiet=False)
 
 
 def fetch_poster(movie_id):

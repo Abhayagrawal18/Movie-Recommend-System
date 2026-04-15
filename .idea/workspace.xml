@@ -5,6 +5,7 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="8a18e3c6-df66-44d7-a9d2-ccc66faf398d" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/requirements.txt" beforeDir="false" afterPath="$PROJECT_DIR$/requirements.txt" afterDir="false" />
     </list>
@@ -81,7 +82,7 @@
       <workItem from="1775633820722" duration="8776000" />
       <workItem from="1775730166849" duration="3834000" />
       <workItem from="1776141512505" duration="8544000" />
-      <workItem from="1776247718404" duration="3033000" />
+      <workItem from="1776247718404" duration="5642000" />
     </task>
     <servers />
   </component>
