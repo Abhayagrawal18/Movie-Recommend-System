@@ -1,9 +1,19 @@
 import pickle
 import streamlit as st
-import requests
+
+import time
 
 import requests
-import time
+import os
+
+
+def download_similarity():
+    url = "https://drive.google.com/uc?id=1oM8nmC4B60wSF7xO63LpZMKKWS9xnrqS"
+
+    response = requests.get(url)
+
+    with open("similarity.pkl", "wb") as f:
+        f.write(response.content)
 
 
 def fetch_poster(movie_id):
@@ -50,6 +60,9 @@ def recommend(movie):
 
 st.header('Movie Recommender System')
 movies = pickle.load(open('movies.pkl','rb'))
+if not os.path.exists("similarity.pkl"):
+    download_similarity()
+
 similarity = pickle.load(open('similarity.pkl','rb'))
 
 movie_list = movies['title'].values
